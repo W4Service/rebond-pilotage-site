@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex, nofollow" />
+<title>Retour à l'appli Pilotage</title>
+</head>
+<body style="background:#680920;color:#f4f0e6;font:16px -apple-system,sans-serif;text-align:center;padding:40px 20px">
+<!-- Retour de la connexion Microsoft de l'appli iPhone : Supabase n'autorise que pilotage.le-rebond.fr,
+     cette page renvoie le code (protégé par PKCE) vers l'appli. -->
+<p>Retour à l'appli Pilotage…</p>
+<script>location.replace('lerebondpilotage://auth' + location.search + location.hash);</script>
+</body>
+</html>
